@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-sec{
+    width: 95%;
+    max-width: 400px;
+    height: auto;
+    padding: 30px;
+    background-color: #cbf3f0;
+    border-radius: 10px;
+    color: #14213d;
+}
+
+.game-sec h2{
+    font-style: 22px;
+    color: #14213d;
+    text-align: center;
+}
+
+input{
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px 5px;
+    border: 0;
+    outline: 0;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.buttons button{
+    padding: 5px 10px;
+    background-color: #ff9f1c;
+    color: #14213d;
+    border: 1px solid #ff9f1c;
+    cursor: pointer;
+}
+
+button:disabled{
+    cursor: not-allowed;
+}
+
+.result{
+    margin-top: 20px;
+    font-size: 16px;
+    color: red;
+    text-align: center;
+}
+
+.all-guesses{
+    margin-top: 20px;
+    font-size: 16px;
+    color: blue;
+    text-align: center;
+}
